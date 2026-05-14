@@ -1,0 +1,28 @@
+# IoT-Based Personal Security System
+
+## Description
+This project is developed using ESP32 and MPU6050 sensor to detect emergency situations like falls or sudden movements.
+
+The system sends real-time updates to the ThingSpeak cloud platform for monitoring and safety purposes.
+
+## Technologies Used
+- ESP32
+- Arduino IDE
+- Embedded C
+- MPU6050 Sensor
+- ThingSpeak Cloud
+
+## Features
+- Emergency detection
+- Real-time monitoring
+- Cloud data updates
+- IoT-based safety solution
+
+## Components Used
+- ESP32 DevKit V1
+- MPU6050 Sensor
+- Jumper wires
+- USB cable
+
+## Author
+Fahmeeda Begum
